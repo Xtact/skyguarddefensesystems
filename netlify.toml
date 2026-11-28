@@ -6,6 +6,9 @@
   publish = "."
   command = "python3 .build/branding.py"
 
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
 [context.production]
   branch = "main"
 
