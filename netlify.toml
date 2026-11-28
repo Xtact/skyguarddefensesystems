@@ -3,22 +3,12 @@
 # ==========================================
 
 [build]
-  # Tells Netlify to publish the root directory where your HTML lives
   publish = "."
-  
-  # Tells Netlify there is no complex build pipeline (like React or Node)
-  # Just take the raw HTML/CSS/JS files and push them live instantly.
-  command = ""
+  command = "python3 .build/branding.py"
 
-# Explicitly lock production deployments to your main GitHub branch
 [context.production]
   branch = "main"
 
-# ==========================================
-# SEO & REDIRECT RULES
-# ==========================================
-
-# Fixes the Bing duplicate content error by forcing /index.html to the root domain
 [[redirects]]
   from = "/index.html"
   to = "/"
