@@ -4,7 +4,7 @@
 
 [build]
   publish = "."
-  command = "python3 .build/branding.py"
+  command = "python3 .build/branding.py && python3 .build/mobile_header.py"
 
 [build.environment]
   PYTHON_VERSION = "3.12"
