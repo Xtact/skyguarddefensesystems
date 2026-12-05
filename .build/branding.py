@@ -66,4 +66,6 @@ for path, route, title, desc, headline, subtitle, image in [
     ('physics/index.html', '/physics/', 'The Physics Behind O.T.I.S. | SkyGuard Labs', 'A short visual walkthrough of physical geometry in optical sensing.', 'The Physics Behind O.T.I.S.', 'A SkyGuard Labs visual walkthrough', 'skyguard-physics-v3.png'),
 ]:
     card(headline, subtitle, image)
-    update(path, route, title, desc, image)
+    # The homepage now declares its brand-kit metadata directly in index.html.
+    if path != 'index.html':
+        update(path, route, title, desc, image)
